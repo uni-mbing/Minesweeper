@@ -1,0 +1,2 @@
+/usr/bin/ar qc libBomb.a CMakeFiles/Bomb.dir/Bomb.cpp.o
+/usr/bin/ranlib libBomb.a

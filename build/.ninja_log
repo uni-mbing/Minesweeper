@@ -1,0 +1,14 @@
+# ninja log v5
+2	33	1735889303470356204	src/CMakeFiles/Bomb.dir/Bomb.cpp.o	a6c41157cad51fed
+1838	1870	1735917212250480458	src/libMinesweeper_Game.a	312d7c3ede8d13a3
+1870	1966	1735917212345479129	bin/Minesweeper	c71edd8238935784
+33	64	1735889303502355756	src/libBomb.a	cc5cb1e343b3616d
+3	730	1735917027009075055	src/CMakeFiles/Minesweeper.dir/main.cpp.o	63b36734f53647ff
+3	1838	1735917212214480961	src/CMakeFiles/Minesweeper_Game.dir/Minesweeper.cpp.o	7980dd25724047a
+5	728	1736514678015468115	src/CMakeFiles/Minesweeper.dir/main.cpp.o	63b36734f53647ff
+6	1870	1736514679155452311	src/CMakeFiles/Minesweeper_Game.dir/Minesweeper.cpp.o	7980dd25724047a
+1870	1903	1736514679190451826	src/libMinesweeper_Game.a	312d7c3ede8d13a3
+1903	1997	1736514679283450537	bin/Minesweeper	c71edd8238935784
+30	1869	1736514716183938661	src/CMakeFiles/Minesweeper_Game.dir/Minesweeper.cpp.o	7980dd25724047a
+1869	1909	1736514716227938050	src/libMinesweeper_Game.a	312d7c3ede8d13a3
+1910	2025	1736514716341936468	bin/Minesweeper	c71edd8238935784

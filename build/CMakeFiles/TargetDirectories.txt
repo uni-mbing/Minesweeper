@@ -1,0 +1,7 @@
+/home/max/Documents/Code/C++/Minesweeper_C++/build/CMakeFiles/edit_cache.dir
+/home/max/Documents/Code/C++/Minesweeper_C++/build/CMakeFiles/rebuild_cache.dir
+/home/max/Documents/Code/C++/Minesweeper_C++/build/src/CMakeFiles/Minesweeper.dir
+/home/max/Documents/Code/C++/Minesweeper_C++/build/src/CMakeFiles/Minesweeper_Game.dir
+/home/max/Documents/Code/C++/Minesweeper_C++/build/src/CMakeFiles/Bomb.dir
+/home/max/Documents/Code/C++/Minesweeper_C++/build/src/CMakeFiles/edit_cache.dir
+/home/max/Documents/Code/C++/Minesweeper_C++/build/src/CMakeFiles/rebuild_cache.dir

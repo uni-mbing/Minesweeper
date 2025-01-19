@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/max/Documents/Code/C++/Minesweeper_C++/build",
+  "command": "/usr/bin/g++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -I/home/max/Documents/Code/C++/Minesweeper_C++/include -isystem /home/max/anaconda3/include -isystem /usr/include/SDL2 -g -std=gnu++17 -o src/CMakeFiles/Minesweeper.dir/main.cpp.o -c /home/max/Documents/Code/C++/Minesweeper_C++/src/main.cpp",
+  "file": "/home/max/Documents/Code/C++/Minesweeper_C++/src/main.cpp",
+  "output": "src/CMakeFiles/Minesweeper.dir/main.cpp.o"
+},
+{
+  "directory": "/home/max/Documents/Code/C++/Minesweeper_C++/build",
+  "command": "/usr/bin/g++ -DFMT_SHARED -DSPDLOG_COMPILED_LIB -DSPDLOG_FMT_EXTERNAL -DSPDLOG_SHARED_LIB -I/home/max/Documents/Code/C++/Minesweeper_C++/include -isystem /usr/include/SDL2 -isystem /home/max/anaconda3/include -g -std=gnu++17 -o src/CMakeFiles/Minesweeper_Game.dir/Minesweeper.cpp.o -c /home/max/Documents/Code/C++/Minesweeper_C++/src/Minesweeper.cpp",
+  "file": "/home/max/Documents/Code/C++/Minesweeper_C++/src/Minesweeper.cpp",
+  "output": "src/CMakeFiles/Minesweeper_Game.dir/Minesweeper.cpp.o"
+},
+{
+  "directory": "/home/max/Documents/Code/C++/Minesweeper_C++/build",
+  "command": "/usr/bin/g++ -I/home/max/Documents/Code/C++/Minesweeper_C++/include -g -std=gnu++17 -o src/CMakeFiles/Bomb.dir/Bomb.cpp.o -c /home/max/Documents/Code/C++/Minesweeper_C++/src/Bomb.cpp",
+  "file": "/home/max/Documents/Code/C++/Minesweeper_C++/src/Bomb.cpp",
+  "output": "src/CMakeFiles/Bomb.dir/Bomb.cpp.o"
+}
+]

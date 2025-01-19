@@ -1,0 +1,2 @@
+/usr/bin/ar qc libMinesweeper_Game.a CMakeFiles/Minesweeper_Game.dir/Minesweeper.cpp.o
+/usr/bin/ranlib libMinesweeper_Game.a
