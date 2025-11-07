@@ -2,6 +2,7 @@
 
 #include <fmt/core.h>
 #include <SFML/Graphics.hpp>
+#include <spdlog/spdlog.h>
 #include <iostream>
 #include <Bomb.hpp>
 #include <vector>
@@ -13,7 +14,6 @@
 #include <filesystem>
 #include <chrono>
 #include <thread>
-#include <spdlog/spdlog.h>
 
 enum Difficulty{EASY, MEDIUM, HARD, IMPOSSIBLE};
 

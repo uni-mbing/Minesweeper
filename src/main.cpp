@@ -12,9 +12,6 @@ int main(int argc, char** argv){
         diff = EASY;
     }
 
-    int t = 48;
-    double m = 42;
-
     Minesweeper_Game game(diff);
     game.start_game();
 

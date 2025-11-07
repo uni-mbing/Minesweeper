@@ -5,13 +5,13 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "(gdb) Debug",
+            "name": "(gdb) Starten",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/build/bin/Minesweeper",
-            "args": ["MEDIUM"],
+            "program": "${workspaceFolder}/build-debug/src/Minesweeper",
+            "args": ["HARD"],
             "stopAtEntry": false,
-            "cwd": "${workspaceFolder}",
+            "cwd": "${fileDirname}",
             "environment": [],
             "externalConsole": false,
             "MIMode": "gdb",
@@ -27,37 +27,6 @@
                     "ignoreFailures": true
                 }
             ]
-        },
-
-        
-        {
-            "name": "Debug Main",
-            "type": "cppdbg",
-            "request": "launch",
-            "program": "${workspaceFolder}/build/bin/Minesweeper",  // Pfad zu deinem ausführbaren Programm
-            "args": [], // Argumente, die an das Programm übergeben werden sollen
-            "stopAtEntry": false,
-            "cwd": "${workspaceFolder}",  // Arbeitsverzeichnis
-            "environment": [],
-            "externalConsole": false,
-            "MIMode": "gdb",
-            "setupCommands": [
-                {
-                    "description": "Enable pretty-printing for gdb",
-                    "text": "-enable-pretty-printing",
-                    "ignoreFailures": true
-                }
-            ],
-            "preLaunchTask": "build",  // Baue die Aufgabe vor dem Start des Debugging
-            // "postDebugTask": "clean",  // Eine optionale Bereinigung nach dem Debuggen
-            "logging": {
-                "trace": true,
-                "traceResponse": true,
-                "engineLogging": true
-            },
-            "sourceFileMap": {
-                "/build/": "${workspaceFolder}/"  // Quell-Datei-Mapping
-            }
         }
     ]
 }
